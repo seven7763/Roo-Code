@@ -52,6 +52,8 @@ For the complete, up-to-date model list and capabilities, see [OpenAI's models d
 4.  **Select Model:** Choose your desired model from the "Model" dropdown.
 5.  **(Optional) Base URL:** If you need to use a custom base URL, enter the URL. Most people won't need to adjust this.
 
+> **Tip:** The same custom Base URL pattern works with any OpenAI-compatible multi-model gateway when you are not using the official OpenAI API — for example [DaoXE](https://daoxe.com/?utm_source=github&utm_medium=organic&utm_campaign=roo-code&utm_content=openai_base_url) at `https://api.daoxe.com/v1`.
+
 ---
 
 ## Advanced Features
