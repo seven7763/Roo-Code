@@ -18,6 +18,7 @@ Roo Code supports a wide range of AI model providers that offer APIs compatible 
 
 - **Local models** running through tools like Ollama and LM Studio (covered in separate sections).
 - **Cloud providers** like Perplexity, Together AI, Anyscale, and others.
+- **Multi-model gateways** such as [DaoXE](https://daoxe.com?utm_source=github&utm_medium=organic&utm_campaign=roo-code&utm_content=openai-compatible) (`https://api.daoxe.com/v1`).
 - **Any other provider** offering an OpenAI-compatible API endpoint.
 
 This document focuses on setting up providers _other than_ the official OpenAI API (which has its own [dedicated configuration page](/providers/openai)).
